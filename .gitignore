@@ -32,3 +32,6 @@ yarn-error.log*
 
 # generated caches
 .cache
+
+.vercel
+.env*
